@@ -5,6 +5,6 @@
     "slappforge-sdk-aws": "0.0.5"
   },
   "devDependencies": {
-    "aws-sdk": "2.176.0"
+    "aws-sdk": "2.1693.0"
   }
 }
